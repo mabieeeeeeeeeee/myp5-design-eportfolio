@@ -1,2 +1,3 @@
-# myp5-design-eportfolio
-MYP5 Design e-portfolio: Greenwashing Habits
+# Greenwashing Habits
+*MYP5 Design E-portfolio*
+
